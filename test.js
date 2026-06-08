@@ -1,0 +1,1 @@
+console.log("This world is a treat")
