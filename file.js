@@ -1,4 +1,2 @@
-for(let i; i < 10; i++){
-    console.log("Hello world")
-    console.log("@" * i)
-}
+console.log("Hello world")
+console.log("Ye duniya titar di")
